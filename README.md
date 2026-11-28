@@ -1,6 +1,6 @@
 # Onknight Launcher
 
-<img src="docs/icon-512.png" width="160" alt="Onknight Launcher icon">
+<img src="docs/icon-512.png" width="160" alt="https://github.com/onknight/Onknight_TVAndroidLauncher-/blob/main/Gemini_Generated_Image_3ysiyi3ysiyi3ysi.jpg">
 
 A lightweight custom home screen for Android TV, built for a Sony Bravia but written to run on any Android TV. Weather with icons, system stats, clock, a favourites row and an all-apps grid over your own wallpaper.
 
