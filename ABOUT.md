@@ -12,7 +12,8 @@ My TV was sluggish and the stock home screen was full of recommendations and ads
 - **Weather with icons.** The location is detected automatically from your internet connection, with a manual "Set my city" option. It shows current conditions and a five-day forecast, using icons drawn in code, in Celsius or Fahrenheit depending on your country.
 - **System stats.** Live memory use, free storage and network speed on the home screen.
 - **Clock and date** that follow the TV's own time zone.
-- **One Menu button.** It opens a scrolling list with All apps, Settings, and Add or Remove an app row.
+- **Voice.** A Voice tile in Row 1 listens for an app name, so "open Play Store" or "Amazon Prime" opens that app without the stock Google home screen.
+- **One Menu button.** It opens a scrolling list with All apps, Voice, Settings, TV settings, and Add or Remove an app row.
 - **Up to three app rows.** Row 1 holds your favourites and the Menu button. Extra rows sit beneath it and fill with the apps you use most.
 - **Smart ordering.** Favourites sort by how often you launch them. They are re-sorted only when you come back to the launcher, never while you are navigating, so tiles do not jump around under your remote. You can turn this off or reset the counts.
 - **Tile size.** Auto-fit, Compact, Standard or Large. Tiles also scale automatically with the number of rows and your screen width.
@@ -26,6 +27,8 @@ I built it iteratively with Claude, Anthropic's AI assistant, working through th
 
 ## Version history
 
+- **1.3** - Voice: a Voice tile and Menu entry that open the app you name, and a TV settings entry. Now also runs as the home screen on a Chromecast with Google TV 4K.
+- **1.2** - Choose your own favourite apps for Row 1.
 - **1.0** - First full release. Row 1 holds only your favourites plus Menu, extra rows go beneath it, and tiles scale by row count and screen width, with a Tile size setting.
 - **0.7** - One Menu button replaces All apps and Settings, with Add and Remove an app row.
 - **0.6** - One to three favourite rows and usage-based ordering.
